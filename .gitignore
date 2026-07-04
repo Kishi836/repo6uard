@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# node
+node_modules/
+dist/
+*.local
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# logs
+*.log
